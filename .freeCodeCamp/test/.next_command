@@ -66,3 +66,4 @@ cat name.txt
 cat < name.txt
 echo smail
 touch script.sh
+chmod +x script.sh
