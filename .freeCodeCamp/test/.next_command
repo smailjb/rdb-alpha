@@ -62,3 +62,4 @@ echo $NAME
 echo smail
 echo $NAME
 cat
+cat name.txt
