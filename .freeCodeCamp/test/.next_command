@@ -74,3 +74,4 @@ __vsc_prompt_cmd_original
 echo smail
 echo smail
 ./script.sh < name.txt
+./script.sh < name.txt 2> stderr.txt
