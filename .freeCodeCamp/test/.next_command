@@ -61,3 +61,4 @@ read NAME < name.txt
 echo $NAME
 echo smail
 echo $NAME
+cat
